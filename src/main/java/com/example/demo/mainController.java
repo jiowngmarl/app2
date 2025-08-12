@@ -10,6 +10,6 @@ public class mainController {
 	@GetMapping
 	@ResponseBody
 	public String main() {
-		return "app2 main";
+		return "app2 main park H G";
 	}
 }
